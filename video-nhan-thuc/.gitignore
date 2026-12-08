@@ -1,0 +1,9 @@
+config/settings.yaml
+config/.env
+episodes/*
+!episodes/.gitkeep
+__pycache__/
+.venv/
+*.mp4
+*.wav
+*.mp3

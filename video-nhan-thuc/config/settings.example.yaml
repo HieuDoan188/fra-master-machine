@@ -1,0 +1,42 @@
+# Copy thành settings.yaml rồi chỉnh.
+channel:
+  name: "Tên kênh"
+  language: vi-VN
+
+format:
+  default: short            # short | long
+  short: { aspect: "9:16", resolution: [1080, 1920], target_seconds: 75 }
+  long:  { aspect: "16:9", resolution: [1920, 1080], target_seconds: 360 }
+
+topics:
+  lookback_hours: 72
+  rss:
+    - https://vnexpress.net/rss/thoi-su.rss
+    - https://vnexpress.net/rss/suc-khoe.rss
+    - https://tuoitre.vn/rss/thoi-su.rss
+    - https://thanhnien.vn/rss/thoi-su.rss
+  google_trends_geo: VN
+  exclude_categories: [chinh-tri-nhay-cam, vu-an-dang-dieu-tra, doi-tu]
+
+research:
+  min_independent_sources: 3
+
+images:
+  providers: [wikimedia, openverse, pexels, unsplash]   # theo thứ tự ưu tiên
+  allowed_licenses: [cc0, pdm, by, by-sa, pexels, unsplash]
+  min_width: 1080
+  per_scene: 2
+
+tts:
+  provider: edge-tts         # edge-tts (thử) | azure | fpt | google | elevenlabs
+  voice: vi-VN-HoaiMyNeural  # hoặc vi-VN-NamMinhNeural
+  rate: "+0%"
+
+render:
+  fps: 30
+  font: "Be Vietnam Pro"
+  ken_burns: true
+  loudness_lufs: -14
+  background_music_db: -22
+
+review_gates: [topic, script, images, final]

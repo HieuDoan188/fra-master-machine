@@ -7,6 +7,7 @@ Repo của đội **FRA** cho cuộc thi **Master The Machine (MTM-26)**.
 ```
 fra-master-machine/
 ├── team-pack/   # ⭐ Bản nộp thi: team-sdlc-pack cho mtm-player + Codex
+├── video-nhan-thuc/ # Dự án riêng: flow tạo video lồng tiếng nâng cao nhận thức (xem PLAN.md)
 ├── dist/        # ZIP + SHA256 do team-pack/build.ps1 tạo ra (gitignored)
 └── legacy/      # Prototype cũ (Python brain + OpenHands), KHÔNG dùng trong trận
 ```
